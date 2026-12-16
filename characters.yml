@@ -1,0 +1,12 @@
+# Thêm nhân vật: tên phải trùng với tên trước dấu "：" trong file kịch bản.
+# Danh sách giọng tiếng Nhật: chạy `edge-tts --list-voices | grep ja-JP`
+characters:
+  ユイ:
+    voice: ja-JP-NanamiNeural   # nữ
+    rate: "-5%"                 # chậm lại cho dễ nghe (tuỳ chọn)
+  ミン:
+    voice: ja-JP-KeitaNeural    # nam
+    rate: "-5%"
+
+settings:
+  pause_ms: 500                 # khoảng lặng giữa các lượt nói

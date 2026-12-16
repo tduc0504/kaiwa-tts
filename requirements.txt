@@ -1,0 +1,4 @@
+edge-tts>=7.0
+pydub
+pyyaml
+audioop-lts; python_version >= "3.13"

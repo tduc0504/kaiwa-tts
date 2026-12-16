@@ -6,6 +6,7 @@ on:
       - "scripts/**"
       - "characters.yml"
       - "generate.py"
+      - ".github/workflows/generate.yml"
   workflow_dispatch:
 
 permissions:
